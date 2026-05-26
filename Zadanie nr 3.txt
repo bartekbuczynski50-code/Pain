@@ -1,0 +1,18 @@
+Gotowanie
+
+W czym AI może Ci realnie pomóc?
+Kuchnia "zero waste" (Gotowanie z tego, co masz w lodówce): Masz w lodówce tylko krewetki, końcówkę makaronu, trochę bazylii i napoczętą śmietankę? AI natychmiast ułoży z tego spójny, pyszny przepis (np. kremowe spaghetti z bazylią i krewetkami), zamiast pozwalać składnikom się zmarnować.
+
+Ratowanie kulinarnych wpadek: Przesoliłeś zupę? Sos wyszedł zbyt rzadki? Ciasto nie chce urosnąć? AI w kilka sekund podpowie Ci chemiczne lub kulinarne triki, jak zneutralizować błąd i uratować danie w trakcie pracy.
+
+Modyfikacja przepisów (Zamienniki): Chcesz zrobić deser (np. sernik), ale wpada kumpel, który nie je rodzynek, albo sam chcesz poeksperymentować z nietypowymi dodatkami? AI idealnie przeliczy proporcje i podpowie, czym zastąpić dany składnik, żeby struktura dania wciąż była idealna.
+
+Jakie narzędzie AI można do tego użyć?
+Gemini lub ChatGPT – jako wszechstronni asystenci kuchenni. Świetnie radzą sobie z improwizacją, modyfikacją przepisów i odpowiadaniem na pytania w czasie rzeczywistym.
+
+ChefGPT – dedykowana aplikacja AI stworzona specjalnie dla pasjonatów gotowania, która pozwala m.in. wpisać posiadane składniki i generuje z nich gotowe receptury.
+
+Na co trzeba bardzo uważać w kuchni z AI?
+Brak "wyczucia smaku" i ślepe zaufanie: AI nie ma kubków smakowych. Może podać przepis, w którym proporcje przypraw (np. ostrej papryki czy soli) będą dla Ciebie za mocne. Zawsze kontroluj smak w trakcie gotowania – AI daje ramy, ale to Twój język jest ostatecznym sędzią.
+
+Błędy w temperaturach i czasie (Kopiowanie bez myślenia): AI może napisać „piecz przez 45 minut w 180°C”, ale każdy piekarnik grzeje trochę inaczej, a grubość mięsa czy wielkość formy do ciasta zawsze się różni. Jeśli nie będziesz sprawdzać potrawy w trakcie (np. patyczkiem lub termometrem kuchennym), łatwo można coś spalić lub niedopiec.

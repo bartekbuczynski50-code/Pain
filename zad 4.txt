@@ -1,0 +1,40 @@
+1. Jaki problem ma rozwiązać AI?
+Projekt ma rozwiązać problem niepowtarzalności wypieków i pękania/opadania sernika. Model AI ma za zadanie przewidzieć (zanim jeszcze włożysz ciasto do piekarnika!), czy z podanych proporcji składników i parametrów pieczenia sernik wyjdzie idealnie kremowy, czy też istnieje ryzyko kulinarnej klapy.
+
+2. Jakie dane będą potrzebne?
+Do stworzenia takiego modelu potrzebujemy tabeli z historią naszych dotychczasowych wypieków (tzw. danych historycznych). Każdy wiersz to jeden upieczony sernik. Potrzebujemy następujących informacji:
+
+Składniki (w gramach): ilość twarogu, liczba jajek, ilość cukru, ilość mąki/skrobi, opcjonalne dodatki (np. garść rodzynek).
+
+Parametry pieczenia: temperatura piekarnika (np. 160°C), czas pieczenia (w minutach), tryb (góra-dół czy termoobieg), czy zastosowano kąpiel wodną (tak/nie).
+
+Wynik (Etykieta): Ocena końcowa wypieku – np. 1 (sernik idealny, kremowy) lub 0 (sernik opadł, pękł lub wyszedł zakalec).
+
+3. Jak trzeba przygotować dane?
+Surowe zapiski z notesu kuchennego nie nadają się od razu dla komputera. Musimy je uporządkować (tzw. preprocessing):
+
+Ujednolicenie jednostek: Zamieniamy zwroty typu „szklanka cukru” czy „6 jajek” na konkretne gramatury (np. 200g cukru, 300g jajek). AI najlepiej rozumie czyste liczby.
+
+Czyszczenie danych: Usuwamy niepełne zapiski (np. te, gdzie zapomnieliśmy zapisać czasu pieczenia).
+
+Formatowanie cech (kodowanie): Informację o kąpieli wodnej (Tak/Nie) zamieniamy na system binarny (1 dla "tak", 0 dla "nie").
+
+Podział danych: Dzielimy naszą tabelę na dwie części: zbiór treningowy (80% danych, na których AI będzie się uczyć) oraz zbiór testowy (20% danych, na których sprawdzimy, czy AI faktycznie nauczyło się przewidywać poprawnie).
+
+4. Jak będzie wyglądać trenowanie modelu?
+Ponieważ nasz problem polega na przypisaniu ciasta do jednej z dwóch kategorii (idealne vs. nieudane), użyjemy prostego algorytmu klasyfikacji (np. Regresji Logistycznej lub Drzewa Decyzyjnego).
+
+Podajemy modelowi dane ze zbioru treningowego (składniki i parametry) oraz informację, jaki był wynik (1 lub 0).
+
+Algorytm zaczyna szukać matematycznych zależności – zauważa np., że gdy stosunek jajek do sera jest zbyt wysoki, a temperatura przekracza 170°C, sernik prawie zawsze dostaje ocenę 0.
+
+Model stopniowo dostraja swoje wewnętrzne parametry (wagi), aby popełniać jak najmniej błędów.
+
+Na koniec sprawdzamy model na zbiorze testowym. Jeśli na 20 nieznanych mu wcześniej przepisów poprawnie przewidział los 18 serników, oznacza to, że nasz model ma 90% skuteczności i jest gotowy do pracy.
+
+5. Gdzie i jak takie AI można wdrożyć?
+Wdrożenie (czyli udostępnienie gotowego modelu użytkownikowi) może być bardzo proste i codzienne:
+
+Aplikacja webowa lub arkusz Google Sheets: Tworzymy prosty arkusz w Google Sheets połączony z naszym skryptem AI. Przed rozpoczęciem pieczenia wpisujesz w tabelkę: ile dajesz sera, ile jajek i na ile ustawiasz piekarnik.
+
+Jak to działa w praktyce? Skrypt uruchamia model w tle, a komórka na ekranie podświetla się na zielono: "Przepis bezpieczny, sernik wyjdzie idealny!" albo na czerwono: "Uwaga! Za wysoka temperatura jak na tę ilość jajek. Zredukuj temperaturę do 150°C i wydłuż czas o 10 minut, aby uniknąć pęknięcia".
